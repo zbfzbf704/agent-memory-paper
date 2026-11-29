@@ -10,6 +10,7 @@ Research papers by Baofeng Zhao on long-running agent memory systems. Preprints 
 | **An Evidenced Account** — field notes from running a personal agent system (essay) | Independent essay · Published v1.3 | [10.5281/zenodo.23187419](https://doi.org/10.5281/zenodo.23187419) |
 | **Fifty-Two Minutes at Critical Density?** — a quantitative dissection of one night of memory emergence | Preprint v1.2 | [10.5281/zenodo.23228767](https://doi.org/10.5281/zenodo.23228767) |
 | **Which Surfaces Obey?** — registration of an explicit address instruction across the layers of a deployed personal agent system | Preprint v1.1 | [10.5281/zenodo.23497771](https://doi.org/10.5281/zenodo.23497771) |
+| **Initiative Emergence** — a two-window record and a safety spectrum from a personal agent system | Preprint v1.0 | [10.5281/zenodo.24640139](https://doi.org/10.5281/zenodo.24640139) |
 
 ---
 
@@ -59,6 +60,7 @@ paper/
   essay_evidenced_account_en.pdf / essay_evidenced_account_zh.pdf   # Paper 4 (essay)
   emergence_night_en.pdf / emergence_night_zh.pdf          # Paper 5 (B)
   address_uptake_en.pdf / address_uptake_zh.pdf            # Paper 6 (D)
+  initiative_emergence_en.pdf / initiative_emergence_zh.pdf # Paper 7 (two-window)
   figures/                             # all 7 figures (PNG, 2x)
 tools/
   silence_test.md                      # The Silence Test — audit protocol
