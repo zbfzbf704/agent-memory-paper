@@ -11,6 +11,7 @@ Research papers by Baofeng Zhao on long-running agent memory systems. Preprints 
 | **Fifty-Two Minutes at Critical Density?** — a quantitative dissection of one night of memory emergence | Preprint v1.3 | [10.5281/zenodo.23228767](https://doi.org/10.5281/zenodo.23228767) |
 | **Which Surfaces Obey?** — registration of an explicit address instruction across the layers of a deployed personal agent system | Preprint v1.4 | [10.5281/zenodo.23497771](https://doi.org/10.5281/zenodo.23497771) |
 | **Initiative Emergence** — a two-window record and a safety spectrum from a personal agent system | Preprint v1.2 | [10.5281/zenodo.24640139](https://doi.org/10.5281/zenodo.24640139) |
+| **Grown, Not Designed** — architecture as a learned property of a long-running personal agent system | Preprint v1.0 | [10.5281/zenodo.24915141](https://doi.org/10.5281/zenodo.24915141) |
 
 ---
 
@@ -116,3 +117,20 @@ python3 tools/sigma_access_check.py --db path/to/your.db --table nodes \
 - 预印本 DOI：[10.5281/zenodo.23068930](https://doi.org/10.5281/zenodo.23068930)
 - 项目页：https://www.hudiege.cn/research/
 - 论文文本 CC BY 4.0，代码 MIT。
+
+---
+
+# Grown, Not Designed
+
+**Architecture as a Learned Property of a Long-Running Personal Agent System**
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24915141-blue)](https://doi.org/10.5281/zenodo.24915141)
+[![License: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
+
+Baofeng Zhao · Independent Researcher · baofeng@hudiege.cn
+
+> Preprint DOI: **[10.5281/zenodo.24915141](https://doi.org/10.5281/zenodo.24915141)** · Project page: **https://www.hudiege.cn/research/**
+
+A single-system practice report: over roughly seven months, a single operator with no programming background grew a long-running personal agent system entirely through natural language. Growth rings (two self-reversed over-expansions), governance-as-development (recurring error classes converted into machine-checked gates), a longitudinal repair-recovery arc, three internal ablations, and a practitioner's safety spectrum with its own withdrawal. Bilingual (EN/ZH).
+
+- [English PDF](paper/grown_not_designed_en.pdf) · [中文 PDF](paper/grown_not_designed_zh.pdf)
